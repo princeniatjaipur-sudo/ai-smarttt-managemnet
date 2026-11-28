@@ -1,1 +1,1 @@
-# ai-smart-managemnet
+# ai-smarttt-managemnet
